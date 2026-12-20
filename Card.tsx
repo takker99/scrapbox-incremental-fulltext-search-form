@@ -39,7 +39,9 @@ export const Card = (
       const words = line.split(regExp);
       return (
         <span>
-          {words.map((word, i) => i % 2 === 0 ? word : <strong>{word}</strong>)}
+          {words.map((word, i) =>
+            i % 2 === 0 ? word : <strong key={i}>{word}</strong>
+          )}
         </span>
       );
     });

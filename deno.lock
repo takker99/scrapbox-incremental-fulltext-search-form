@@ -1,38 +1,63 @@
 {
-  "version": "4",
+  "version": "5",
   "specifiers": {
+    "jsr:@core/iterutil@0.9": "0.9.0",
     "jsr:@core/unknownutil@4": "4.3.0",
+    "jsr:@core/unknownutil@^4.3.0": "4.3.0",
     "jsr:@cosense/std@0.29": "0.29.2",
+    "jsr:@cosense/std@0.33.0": "0.33.0",
     "jsr:@cosense/types@0.10": "0.10.1",
+    "jsr:@cosense/types@0.12": "0.12.0",
     "jsr:@std/async@1": "1.0.9",
+    "jsr:@std/async@^1.5.1": "1.5.1",
     "jsr:@std/encoding@1": "1.0.5",
     "jsr:@std/regexp@1": "1.0.0",
     "jsr:@takker/md5@0.1": "0.1.0",
     "npm:option-t@5": "5.0.0",
     "npm:option-t@50": "50.0.1",
     "npm:option-t@51": "51.0.0",
+    "npm:option-t@^56.1.2": "56.1.2",
     "npm:preact@10": "10.25.1"
   },
   "jsr": {
+    "@core/iterutil@0.9.0": {
+      "integrity": "29a4ba1af8e79c2d63d96df4948bb995afb5256568401711ae97a1ef06cc67a8"
+    },
     "@core/unknownutil@4.3.0": {
       "integrity": "538a3687ffa81028e91d148818047df219663d0da671d906cecd165581ae55cc"
     },
     "@cosense/std@0.29.2": {
       "integrity": "668d473666b38cf8320394dfb96d31625b3856716f591671687d245af211f3d4",
       "dependencies": [
-        "jsr:@core/unknownutil",
-        "jsr:@cosense/types",
-        "jsr:@std/async",
+        "jsr:@core/unknownutil@4",
+        "jsr:@cosense/types@0.10",
+        "jsr:@std/async@1",
         "jsr:@std/encoding",
         "jsr:@takker/md5",
         "npm:option-t@50"
       ]
     },
+    "@cosense/std@0.33.0": {
+      "integrity": "897f725dd4930b6a1b5e0c8cb9a84ff887814ced1b27d3c9caf7d38e3786512c",
+      "dependencies": [
+        "jsr:@core/iterutil",
+        "jsr:@core/unknownutil@^4.3.0",
+        "jsr:@cosense/types@0.12",
+        "jsr:@std/async@^1.5.1",
+        "npm:option-t@^56.1.2"
+      ]
+    },
     "@cosense/types@0.10.1": {
       "integrity": "13d2488a02c7b0b035a265bc3299affbdab1ea5b607516379685965cd37b2058"
     },
+    "@cosense/types@0.12.0": {
+      "integrity": "25a9f9b0983387cf963733fce4b5f6550acf798b83104df6b4d980dab2c9b2a7"
+    },
     "@std/async@1.0.9": {
       "integrity": "c6472fd0623b3f3daae023cdf7ca5535e1b721dfbf376562c0c12b3fb4867f91"
+    },
+    "@std/async@1.5.1": {
+      "integrity": "c82455dc70cab29a0adf3ac8075db934785bffdd3902af5afcf25d21a74cfd86"
     },
     "@std/encoding@1.0.5": {
       "integrity": "ecf363d4fc25bd85bd915ff6733a7e79b67e0e7806334af15f4645c569fefc04"
@@ -53,6 +78,9 @@
     },
     "option-t@51.0.0": {
       "integrity": "sha512-qgmiuyGKqWdK/dWxX6JX8KX/I0XPyKKZysKioMqXz5+uElzYe+Av5LyF5rMXiBDD2/46RnWrHRYwsKeo5jht2A=="
+    },
+    "option-t@56.1.2": {
+      "integrity": "sha512-FEEXXhblMiDmQbXC/mBUT9VTHKt2V7nIWXEgPPsBP8bZXq4w3sejmWGPdZ+zoKL6GzQLRyYUeV6ZQ1zWH8GIUw=="
     },
     "preact@10.25.1": {
       "integrity": "sha512-frxeZV2vhQSohQwJ7FvlqC40ze89+8friponWUFeVEkaCfhC6Eu4V0iND5C9CXz8JLndV07QRDeXzH1+Anz5Og=="
